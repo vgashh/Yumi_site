@@ -1,0 +1,97 @@
+html[data-theme="strawberry"] {
+  --page-bg:
+    radial-gradient(ellipse at 18% 20%, #fff8fc 0%, transparent 42%),
+    radial-gradient(ellipse at 82% 78%, #ffd8e9 0%, transparent 45%),
+    linear-gradient(135deg, #ffeaf3 0%, #fff1f7 45%, #ffe1ee 100%);
+
+  --ambient-one: #ffc2dc;
+  --ambient-two: #f5c5e2;
+
+  --text: #94627e;
+  --text-soft: #b17e9a;
+  --heading: #c85f96;
+  --heading-glow: rgba(245, 160, 202, .45);
+
+  --accent: #ed91ba;
+  --accent-strong: #d66b9f;
+
+  --card-bg: rgba(255, 250, 253, .72);
+  --card-border: rgba(255, 255, 255, .9);
+  --shadow: rgba(209, 113, 162, .23);
+
+  --social-bg: rgba(255, 255, 255, .55);
+  --social-hover: rgba(255, 255, 255, .96);
+}
+
+html[data-theme="sakura"] {
+  --page-bg:
+    radial-gradient(ellipse at 15% 15%, #68224f 0%, transparent 48%),
+    radial-gradient(ellipse at 90% 85%, #a32269 0%, transparent 45%),
+    linear-gradient(135deg, #29142f 0%, #451839 48%, #70204f 100%);
+
+  --ambient-one: #ff3d9b;
+  --ambient-two: #a931b6;
+
+  --text: #ffe0f1;
+  --text-soft: #e9b5d4;
+  --heading: #ffb1db;
+  --heading-glow: rgba(255, 50, 165, .65);
+
+  --accent: #ff79c4;
+  --accent-strong: #ff9bd5;
+
+  --card-bg: rgba(72, 22, 57, .68);
+  --card-border: rgba(255, 166, 220, .32);
+  --shadow: rgba(255, 39, 151, .27);
+
+  --social-bg: rgba(255, 221, 241, .07);
+  --social-hover: rgba(255, 221, 241, .15);
+}
+
+html[data-theme="sakura"] .theme-control,
+html[data-theme="sakura"] .sound-button {
+  border-color: rgba(255, 166, 220, .3);
+}
+
+html[data-theme="sakura"] .theme-control select option {
+  background: #451839;
+  color: #ffe0f1;
+}
+
+html[data-theme="sakura"] .avatar {
+  background: linear-gradient(145deg, #542344, #8b3568);
+}
+
+html[data-theme="sakura"] .avatar-wrap {
+  background: linear-gradient(135deg, #ff6ebc, #ffb6df, #bc44a1);
+  box-shadow:
+    0 0 0 4px rgba(255, 79, 177, .2),
+    0 0 28px rgba(255, 55, 163, .25);
+}
+
+html[data-theme="sakura"] .avatar-status {
+  border-color: #481a3b;
+}
+
+html[data-theme="sakura"] .social-link {
+  border-color: rgba(255, 188, 225, .13);
+}
+
+html[data-theme="sakura"] .telegram {
+  --icon-bg: rgba(88, 183, 238, .17);
+  --icon-color: #85d4ff;
+}
+
+html[data-theme="sakura"] .discord {
+  --icon-bg: rgba(164, 135, 255, .18);
+  --icon-color: #c1aaff;
+}
+
+html[data-theme="sakura"] .steam {
+  --icon-bg: rgba(153, 183, 230, .17);
+  --icon-color: #a9c9ff;
+}
+
+html[data-theme="sakura"] .mini-stats {
+  border-top-color: rgba(255, 166, 220, .18);
+}
