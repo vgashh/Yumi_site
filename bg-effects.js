@@ -503,7 +503,7 @@
     const delta = Math.min((time - lastTime) / 1000 || 0, 0.04);
     lastTime = time;
 
-    ctx.clearRect(0, 0, width, height);
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
 
     if (!reducedMotion) {
       updateObjects(delta, time);

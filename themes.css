@@ -95,3 +95,11 @@ html[data-theme="sakura"] .steam {
 html[data-theme="sakura"] .mini-stats {
   border-top-color: rgba(255, 166, 220, .18);
 }
+
+html[data-theme="strawberry"] .video-overlay {
+  background: rgba(255, 235, 245, 0.4);
+}
+
+html[data-theme="sakura"] .video-overlay {
+  background: rgba(40, 15, 35, 0.4);
+}
